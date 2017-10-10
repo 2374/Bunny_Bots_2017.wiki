@@ -1,4 +1,4 @@
-Bunny Bot Design Specs (Not Finalized)  
+### Bunny Bot Design Specs (Not Finalized)  
 
 
 Drivetrain: 8 sims, two per wheel, all move in unison. Except when turning, when one side moves slower than the other (one side moves faster and the other slower by equal amounts (ratios, calculate both sides necessary speed change and half each) to make it maintain the same speed. While going straight it won’t be full speed then, but close). None of this actually matters, though, because the individual sides of the drivetrain will be controlled by the driver, and we don’t have to worry about making the robot turn. All sims on a side always move in unison. Sims are also known as Talons in the code.  
